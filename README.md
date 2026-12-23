@@ -30,6 +30,26 @@ Each demo opens with sample data. [Browse all 42 browser tools →](https://mano
 
 </details>
 
+## Cybersecurity focus
+
+<img src="./security.svg" width="100%" alt="Security research, threat detection and secure full-stack systems">
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
+
+<details>
+<summary><strong>Explore my security projects</strong></summary>
+
+- [Sentinel AI](https://manojrex.netlify.app/#projects) — Linux host and container monitoring, threat detection and recovery research.
+- [CyberShield-X](https://github.com/Manojrex/CyberShield-X) — Windows health and security telemetry dashboard.
+- [Research and events](https://manojrex.netlify.app/#experience) — Conference acceptances and hackathon participation.
+
+</details>
+
 ## Selected work
 
 **[Fundsroom Operations Cloud](https://github.com/Manojrex/fundsroom-operations-cloud)** &nbsp; · &nbsp; [Live app ↗](https://fundsroom-operations-cloud.vercel.app/)  
