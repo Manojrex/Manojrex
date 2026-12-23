@@ -1,26 +1,60 @@
-<img src="./profile-banner.svg" width="100%" alt="Manoj N — Full-stack software developer in Bengaluru, India. Web applications and security research.">
+<a href="https://manojrex.netlify.app/"><img src="./profile-banner.svg" width="100%" alt="Manoj N, full-stack developer in Bengaluru. Open my portfolio."></a>
 
 <p align="center">
   <a href="https://manojrex.netlify.app/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://manojrex.netlify.app/lab/"><strong>Project lab ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/manoj-n-manu">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="#interactive-lab">Try a demo</a> &nbsp; · &nbsp;
+  <a href="#selected-work">Projects</a> &nbsp; · &nbsp;
+  <a href="#research-and-events">Research</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/manoj-n-manu">LinkedIn ↗</a> &nbsp; · &nbsp;
   <a href="mailto:manojnarendra1232@gmail.com">Email</a>
 </p>
 
-I’m Manoj, an Information Science and Engineering student at Dayananda Sagar Academy of Technology and Management. I build software that helps people see what needs attention, from an unpaid invoice to a service reporting unusual activity.
+I’m Manoj, an Information Science and Engineering student at Dayananda Sagar Academy of Technology and Management. I build software that helps people spot what needs attention, from an unpaid invoice to a service reporting unusual activity.
+
+## Interactive lab
+
+<p align="center">
+  <a href="https://manojrex.netlify.app/pipeline/"><img width="32%" src="./pipeline.svg" alt="Pipeline — open the job tracker"></a>
+  <a href="https://manojrex.netlify.app/ledger/"><img width="32%" src="./ledger.svg" alt="Ledger — open the sales dashboard"></a>
+  <a href="https://manojrex.netlify.app/triage/"><img width="32%" src="./triage.svg" alt="Triage — open the support queue"></a>
+</p>
+
+Each demo opens with sample data. [Browse all 42 browser tools →](https://manojrex.netlify.app/lab/#tools)
+
+<details>
+<summary><strong>Three things to try in the demos</strong></summary>
+
+1. **Pipeline** — Move a role to Interview, edit its notes and check that the follow-up date stays with the application.
+2. **Ledger** — Filter by Books and export the results. The table, chart and CSV use the same filtered records. Totals use integer paise to avoid rounding errors.
+3. **Triage** — Compare a blocked team with an individual who has a workaround. The scoring model weights urgency twice as heavily as impact.
+
+</details>
 
 ## Selected work
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Fundsroom Operations Cloud](https://github.com/Manojrex/fundsroom-operations-cloud) | Connects orders, stock, customers and payments in one workspace. [Live app ↗](https://fundsroom-operations-cloud.vercel.app/) | React, TypeScript, Node.js, PostgreSQL |
-| [CyberShield-X](https://github.com/Manojrex/CyberShield-X) | Shows Windows system health alongside security alerts and flags unavailable readings. | Python, FastAPI, React |
-| [Sentinel AI](https://manojrex.netlify.app/#projects) | My final-year project explores real-time threat detection and autonomous recovery for Linux hosts and containers. | Python, Linux, Docker |
-| [Developer portfolio](https://github.com/Manojrex/portfolio) | A static site featuring a canvas animation, three interactive apps and 42 browser tools. | React, TypeScript, esbuild |
+**[Fundsroom Operations Cloud](https://github.com/Manojrex/fundsroom-operations-cloud)** &nbsp; · &nbsp; [Live app ↗](https://fundsroom-operations-cloud.vercel.app/)  
+Follow an order through stock, invoicing and payment in a shared operations workspace.
 
-### Try a demo
+`React` `TypeScript` `Node.js` `PostgreSQL`
 
-[Track applications in Pipeline](https://manojrex.netlify.app/pipeline/) · [Explore CSV sales in Ledger](https://manojrex.netlify.app/ledger/) · [Prioritise tickets in Triage](https://manojrex.netlify.app/triage/)
+**[CyberShield-X](https://github.com/Manojrex/CyberShield-X)**  
+A Windows dashboard that distinguishes missing telemetry from a genuine zero reading and shows alerts alongside system health.
+
+`Python` `FastAPI` `React`
+
+**[Sentinel AI](https://manojrex.netlify.app/#projects)**  
+My final-year project explores how to detect unusual activity and isolate a container while other workloads continue running.
+
+`Python` `Linux` `Docker` `Machine learning`
+
+<details>
+<summary><strong>How I built my portfolio</strong></summary>
+
+[View the source code](https://github.com/Manojrex/portfolio) · [Open the portfolio](https://manojrex.netlify.app/)
+
+I use React and TypeScript to render 47 static pages. The canvas animation pauses when the portrait leaves the viewport, and visitors can turn off motion. The project lab processes CSV files locally in the browser.
+
+</details>
 
 ## Research and events
 
